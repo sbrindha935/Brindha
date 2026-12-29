@@ -1,0 +1,12 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fff}
+.navbar-brand{letter-spacing:1px}.nav-link{font-weight:600;margin:0 8px}.nav-link:hover{color:#198754!important}
+.hero{min-height:500px;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600") center/cover;display:flex;align-items:center;color:#fff;text-align:center}
+.hero h1{font-size:48px;font-weight:bold}.hero p{font-size:20px;margin:20px 0}
+.product-card{border:0;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.1);transition:.3s}
+.product-card:hover{transform:translateY(-10px)}.product-card img{height:230px;object-fit:cover}
+.footer{background:#176b42;color:#fff;padding:35px 10px}
+.auth-section{min-height:100vh;background:linear-gradient(135deg,#d8f3dc,#fff);display:flex;justify-content:center;align-items:center;padding:30px}
+.auth-card{background:#fff;padding:35px;width:100%;max-width:420px;border-radius:15px;box-shadow:0 5px 25px rgba(0,0,0,.1)}
+.auth-card h2{color:#198754;text-align:center;margin-bottom:25px}.auth-card input{margin-bottom:15px;padding:12px}
+@media(max-width:768px){.hero h1{font-size:32px}.hero{min-height:400px}}
